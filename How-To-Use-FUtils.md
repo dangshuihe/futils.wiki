@@ -102,9 +102,9 @@ public class ModelShapedPreferences extends SharedPreferencesImpl {
 ### 四、BaseActivity,BaseFragment的使用：
 主要是对fragment(add,remove)进行封装，详情可以看源码
 
-### 五、日志输出的使用（DebugUtils,ToastUtils）：
+### 五、日志输出的使用（Logger(建议),DebugUtils（废弃）,ToastUtils）：
 示例：
-DebugUtils.printLogD("liu","error");
+Logger.d("liu","error");//可以自行设置全局
 更多可以看源码
 
-### 六、文件类操作，AlertDialoy的使用可以直接看源码
+### 六、文件类操作，AlertDialog的使用可以直接看源码
